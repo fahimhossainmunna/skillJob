@@ -1,5 +1,6 @@
 import About from "../components/layouts/About";
 import Company from "../components/layouts/Company";
+import Future from "../components/layouts/Future";
 import Header from "../components/layouts/Header";
 import HowDoes from "../components/layouts/HowDoes";
 import Opportunity from "../components/layouts/Opportunity";
@@ -12,6 +13,7 @@ const Home = () => {
       <About/>
       <Opportunity/>
       <HowDoes/>
+      <Future/>
     </>
   );
 };
