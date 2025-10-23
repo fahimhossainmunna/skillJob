@@ -33,7 +33,7 @@ const Future = () => {
           className="mb-12"
         >
           <h3 className="text-[32px] sm:text-[40px] lg:text-[48px] text-[#212121] font-medium font-mont leading-[120%] max-w-[630px]">
-            <span className="text-[#8A38EE]">Discover</span> Insights and Tips
+            <span className="text-[#8A38EE]">Discover</span> Insights And Tips
             for Your Future.
           </h3>
         </motion.div>

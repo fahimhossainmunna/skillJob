@@ -11,9 +11,9 @@ import person from "/src/assets/skilss.jpg";
 import victor from "/src/assets/Vector.png";
 import callrobo from "/src/assets/FeatureCard.png";
 import iconOne from "/src/assets/iconpic.jpg";
-import icontwo from "/src/assets/iconTwo.jpg";
-import iconthree from "/src/assets/iconthree.jpg";
-import iconfour from "/src/assets/iconfour.jpg";
+import iconTwo from "/src/assets/iconTwo.jpg";
+import iconThree from "/src/assets/iconthree.jpg";
+import iconFour from "/src/assets/iconfour.jpg";
 import rightIcon from "/src/assets/righticon.jpg";
 
 const Header = () => {
@@ -200,15 +200,22 @@ const Header = () => {
                 <span className="text-[#212121]"> People Join</span>
               </p>
 
-              <div className="flex justify-center sm:justify-start items-center relative my-[10px]">
-                {[iconOne, icontwo, iconthree, iconfour].map((img, i) => (
-                  <Image
-                    key={i}
-                    imgSrc={img}
-                    className={`w-[50px] sm:w-[63px] h-[50px] sm:h-[63px] rounded-full border-4 border-white absolute left-[${i * 20}px]`}
-                  />
-                ))}
-              </div>
+              {/* ✅ FIXED SECTION */}
+             <div className="flex flex-wrap items-center gap-6">
+                             {/* Avatars */}
+                             <div className="flex items-center">
+                               {[iconOne, iconTwo, iconThree, iconFour].map((icon, i) => (
+                                 <Image
+                                   key={i}
+                                   imgSrc={icon}
+                                   className={`w-[64px] h-[64px] rounded-full border-4 border-white ${
+                                     i !== 0 ? "-ml-3" : ""
+                                   }`}
+                                 />
+                               ))}
+                             </div>
+                             </div>
+
 
               <div className="flex justify-center sm:justify-start items-center gap-x-5">
                 <h3 className="text-[22px] sm:text-[24px] text-[#212121] font-medium font-pop">
