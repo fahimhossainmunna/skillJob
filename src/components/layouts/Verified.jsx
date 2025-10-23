@@ -21,7 +21,7 @@ const Verified = () => {
               Looking for a job?
             </h3>
 
-            <h2 className="text-[36px] md:text-[48px] text-[#212121] font-mont font-semibold leading-tight mb-10">
+            <h2 className="text-[36px] md:text-[48px] text-[#212121] w-[380px] font-mont font-semibold leading-tight mb-10">
               Browse Verified Job Listings Now!
             </h2>
 
