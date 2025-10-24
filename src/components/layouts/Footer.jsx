@@ -27,7 +27,7 @@ const Footer = () => {
               <h4 className="text-[26px] font-bold text-gray-700 mb-2 uppercase tracking-wide">
                 Navigation
               </h4>
-              <ul className="space-y-1 text-gray-600 text-[20px] font-pop">
+              <ul className="space-y-1 text-gray-600 text-[16px] font-pop">
                 <li className="hover:text-violet-600 transition duration-300 cursor-pointer">
                   Home
                 </li>
@@ -50,7 +50,7 @@ const Footer = () => {
               <h4 className="text-[26px] font-bold text-gray-700 mb-2 uppercase tracking-wide">
                 Find Talent / Find Job
               </h4>
-              <ul className="space-y-1 text-gray-600 text-[20px] font-pop">
+              <ul className="space-y-1 text-gray-600 text-[16px] font-pop">
                 <li className="hover:text-violet-600 transition cursor-pointer">
                   Find Talent
                 </li>

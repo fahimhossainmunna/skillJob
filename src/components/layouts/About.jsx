@@ -12,7 +12,7 @@ import iconFour from "/src/assets/iconfour.jpg";
 
 const About = () => {
   return (
-    <div className="py-[100px] md:py-[140px] bg-white">
+    <div className="py-[100px] md:py-[140px] bg-white overflow-hidden">
       <Container>
         <Flex className="flex flex-col lg:flex-row items-center justify-between gap-16 lg:gap-24">
           {/* ---------- LEFT SECTION ---------- */}

@@ -67,7 +67,7 @@ const Verified = () => {
               {/* Right side stats */}
               <div className="flex items-center justify-center md:justify-end gap-10">
                 <div className="text-center">
-                  <h3 className="text-[40px] font-medium font-pop text-[#8A38EE]"><span className="text-[#212121]">86M</span>+</h3>
+                  <h3 className="text-[40px] font-medium font-pop text-[#8A38EE]"><span className="text-[#212121]">86</span>M+</h3>
                   <p className="text-[#555] text-[14px] font-pop">
                     Available Jobs
                   </p>
